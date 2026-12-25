@@ -1,13 +1,13 @@
 class PpppDev < Formula
   desc "Standalone T1K8 notification and audio CLI"
   homepage "https://github.com/ut0s/homebrew-pipopapo"
-  version "20261225001220"
+  version "20261225131243"
 
   conflicts_with "ut0s/pipopapo/pppp", because: "both install the pppp command"
 
   on_macos do
-    url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225001220/pppp-v0.1.3-dev.20261225001220-macos-universal.tar.gz"
-    sha256 "28c2df9a8e649282895053886ae0a9ddf5889e9c2c1a4070dc26a1f8cfe59c6e"
+    url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225131243/pppp-v0.1.3-dev.20261225131243-macos-universal.tar.gz"
+    sha256 "8d3d513a232873ca52b65d74b48ebaf4b5f70099afe3a672699095880792852f"
 
     depends_on macos: :ventura
   end
@@ -17,12 +17,12 @@ class PpppDev < Formula
     depends_on "patchelf" => :build
 
     on_intel do
-      url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225001220/pppp-v0.1.3-dev.20261225001220-linux-x86_64.tar.gz"
-      sha256 "4482d38de6693b85ce802e6d057e77ef73c176a8f4652785c4f5f2777eecadde"
+      url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225131243/pppp-v0.1.3-dev.20261225131243-linux-x86_64.tar.gz"
+      sha256 "f512c219bec9c855a65af6228a9906108cc957261635dfca2ac0e90a6f70df3f"
     end
     on_arm do
-      url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225001220/pppp-v0.1.3-dev.20261225001220-linux-aarch64.tar.gz"
-      sha256 "6feb7d2995d5d40be759144c73fbd655c33552e91bbb17ab2219e03a0926883c"
+      url "https://github.com/ut0s/homebrew-pipopapo/releases/download/v0.1.3-dev.20261225131243/pppp-v0.1.3-dev.20261225131243-linux-aarch64.tar.gz"
+      sha256 "26c92ea3514ded1b443a15095047f46ae8464f791c6c53fac6c5dfd1bab6f6fb"
     end
   end
 
